@@ -1,0 +1,130 @@
+@font-face {
+  font-family: Fraunces;
+  src: url(fonts/Fraunces/Fraunces-VariableFont_SOFT-WONK-opsz-wght.ttf);
+}
+
+@font-face {
+  font-family: Montserrat;
+  src: url(fonts/Montserrat/Montserrat-VariableFont_wght.ttf);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-size: 14px;
+  font-family: Montserrat;
+  width: 100vw;
+  display: flex;
+  height: 100vh;
+  background-color: hsl(30, 38%, 92%);
+  padding: 0.5rem;
+}
+
+main {
+  margin: auto;
+  width: 100%;
+  max-width: 350px;
+  background-color: white;
+  display: grid;
+  grid-auto-flow: row;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+@media (min-width: 750px) {
+  main {
+    grid-auto-flow: column;
+    grid-template-columns: 1fr 1fr;
+    max-width: 600px;
+  }
+
+  .image {
+    height: 100%;
+  }
+}
+
+img {
+  width: 100%;
+}
+
+.body-content {
+  margin: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.product-tag {
+  letter-spacing: 4px;
+}
+
+h1 {
+  font-family: Fraunces;
+  font-size: 2rem;
+}
+
+p {
+  color: hsl(228, 12%, 48%);
+}
+
+.price {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.new-price {
+  font-family: Fraunces;
+  font-size: 2rem;
+  font-weight: 700;
+  color: hsl(158, 36%, 37%);
+}
+
+.old-price {
+  color: hsl(228, 12%, 48%);
+  text-decoration: line-through;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  background-color: hsl(158, 36%, 37%);
+  width: 100%;
+  padding: 1rem;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.cart-icon {
+  width: 16px;
+  height: 16px;
+}
+
+a:hover,
+a:focus,
+a:active {
+  background-color: hsl(158, 42%, 18%);
+}
+
+/* Colors
+
+### Primary
+
+- Green 500: hsl(158, 36%, 37%)
+- Green 700: hsl(158, 42%, 18%)
+
+### Neutral
+
+- Black: hsl(212, 21%, 14%)
+- Grey: hsl(228, 12%, 48%)
+- Cream: hsl(30, 38%, 92%)
+- White: hsl(0, 0%, 100%)
+ */
